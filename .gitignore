@@ -1,0 +1,20 @@
+# Credenziali e backup: non devono mai finire nel repo
+backup-ftp/
+backup-ftp-completo/
+hostinger/
+tophost/
+info_trasferimento_dominio.txt
+*.sql
+wp-config*
+
+# Strumenti locali
+.gemini/
+.impeccable/
+.playwright-mcp/
+deploy/.wrangler/
+node_modules/
+
+# Generati o vecchi
+deploy/public/
+sito-v2/shots/
+sito-statico/
