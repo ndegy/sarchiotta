@@ -40,7 +40,7 @@ Fallbacks: Georgia for the serif, the system UI font for the sans.
 - Fixed header, 76px tall: transparent over the hero, solid cream once you scroll past it.
 - Pill buttons (`border-radius: 999px`, min height 50px): terracotta, light and ghost variants.
 - Photos sit on sand placeholders with explicit sizes, so nothing jumps while they load; key photos get an offset gold frame.
-- On phones a sticky bar keeps the call and WhatsApp buttons in reach, and steps aside while the booking form is on screen.
+- On phones a sticky bar keeps the "Call" and "Book" buttons in reach, and steps aside while the booking form is on screen.
 
 ## Motion
 
